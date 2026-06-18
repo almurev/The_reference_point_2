@@ -22,13 +22,7 @@
    pip install -r requirements.txt
 5. Проверить установленные зависимости:
    pip list
-   Package                Version
-   ---------------------- -------
-   mysql-connector-python 9.7.0
-   pip                    25.0.1
-   PyQt6                  6.11.0
-   PyQt6-Qt6              6.11.1
-   PyQt6_sip              13.11.1
+   Package/Version mysql-connector-python 9.7.0 pip 25.0.1 PyQt6 6.11.0 PyQt6-Qt6 6.11.1 PyQt6_sip 13.11.1
 6. Создать базу данных MySQL:
    oil_auto
 7. Импортировать файл: (Заходим в MySQL Workbench -> Serever -> Data Import)
